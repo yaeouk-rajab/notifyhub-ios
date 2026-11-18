@@ -1,7 +1,7 @@
 # notifyhub-ios
 
 Native Swift/SwiftUI companion app to
-[notifyhub](https://github.com/arb-rajab/notifyhub) — demonstrating real
+[notifyhub](https://github.com/yaeouk-rajab/notifyhub) — demonstrating real
 APNs push notifications end-to-end against notifyhub's GraphQL API and
 `notificationReceived` GraphQL subscription.
 
