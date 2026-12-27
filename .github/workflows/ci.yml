@@ -229,3 +229,13 @@ jobs:
   # Package.resolved, no `packages:` in project.yml), so Dependabot's
   # `.github/dependabot.yml` swift/github-actions ecosystems are the
   # ongoing coverage. If a dependency is ever added, add osv-scanner here.
+
+  # The release build, launched in a Simulator, so a broken release shows up
+  # before a tag is pushed.
+  release-build:
+    name: Release build and launch (Simulator)
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v7
+      - run: .github/scripts/simulator-release.sh NotifyHubIOS com.notifyhub.ios 0.0.0
